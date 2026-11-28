@@ -1,0 +1,53 @@
+# ==============================
+# Eclipse / STS Workspace
+# ==============================
+.metadata/
+RemoteSystemsTempFiles/
+.settings/
+.project
+.classpath
+
+# ==============================
+# Maven Build Artifacts
+# ==============================
+target/
+**/target/
+
+# ==============================
+# IDE Files
+# ==============================
+.idea/
+.vscode/
+
+# ==============================
+# Logs and JVM Crash Files
+# ==============================
+*.log
+hs_err_pid*
+replay_pid*
+
+# ==============================
+# OS Files
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Backup Files
+# ==============================
+*.backup
+*.properties.backup
+*.bak
+
+# ==============================
+# Duplicate Nested Workspace
+# ==============================
+swift-dispatch-workspace/
+
+# ==============================
+# Environment Variables / Secrets
+# ==============================
+.env
+.env.*
+!.env.example
